@@ -150,6 +150,9 @@ a:hover {
 .post-content ol, .site-content ol {
   margin-bottom: 1em;
   padding-left: 1.5em;
+}
+
+.post-content ul, .site-content ul {
   list-style: none;
 }
 
@@ -170,6 +173,57 @@ a:hover {
   margin-bottom: 0.4em;
 }
 
+.post-content .frame, .site-content .frame {
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  padding: 1rem;
+  margin-bottom: 1em;
+}
+
+.post-content .frame > :last-child, .site-content .frame > :last-child {
+  margin-bottom: 0;
+}
+
+.post-content details, .site-content details {
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  padding: 1rem;
+  margin-bottom: 1em;
+}
+
+.post-content details > summary, .site-content details > summary {
+  margin: -1rem;
+  padding: 0.75rem 1rem;
+  border-radius: 3px;
+  background: var(--code-bg);
+  color: var(--text-light);
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.post-content details > summary:hover, .site-content details > summary:hover {
+  color: var(--text);
+}
+
+.post-content details > summary:focus-visible, .site-content details > summary:focus-visible {
+  outline: 2px solid var(--text-light);
+  outline-offset: 3px;
+}
+
+.post-content details[open] > summary, .site-content details[open] > summary {
+  margin-bottom: 1rem;
+  border-bottom: 1px solid var(--border);
+  border-radius: 3px 3px 0 0;
+}
+
+.post-content details > summary + *, .site-content details > summary + * {
+  margin-top: 0;
+}
+
+.post-content details > :last-child:not(summary), .site-content details > :last-child:not(summary) {
+  margin-bottom: 0;
+}
+
 .post-content blockquote, .site-content blockquote {
   border-left: 4px solid var(--border);
   padding-left: 1rem;
@@ -187,12 +241,6 @@ a:hover {
   border-radius: 50%;
   float: right;
   margin: 0 0 1rem 1.5rem;
-}
-
-/* Footnotes */
-
-.post-content .footnotes ol, .site-content .footnotes ol {
-  list-style: decimal;
 }
 
 /* Tables */
@@ -245,6 +293,20 @@ a:hover {
 
 .highlight pre {
   margin-bottom: 0;
+}
+
+.post-content .pink-elephant .highlight {
+  color: #b84a72;
+  background: #fff2f6;
+}
+
+.post-content .pink-elephant pre {
+  font-size: 0.75rem;
+  line-height: 1.2;
+}
+
+.post-content .pink-elephant code {
+  font-size: inherit;
 }
 
 /* Tags */
