@@ -1,13 +1,14 @@
 :root {
-  --text: #333;
-  --text-light: #666;
-  --bg: #fff;
-  --link: #2a7ae2;
-  --link-hover: #1756a9;
-  --border: #e8e8e8;
-  --code-bg: #f6f8fa;
-  --tag-bg: #e8f0fe;
-  --tag-text: #1a56db;
+  color-scheme: light dark;
+  --text: light-dark(#333, #ddd);
+  --text-light: light-dark(#666, #999);
+  --bg: light-dark(#fff, #1a1a1a);
+  --link: light-dark(#2a7ae2, #6ea8fe);
+  --link-hover: light-dark(#1756a9, #9ec5fe);
+  --border: light-dark(#e8e8e8, #333);
+  --code-bg: light-dark(#f6f8fa, #262626);
+  --tag-bg: light-dark(#e8f0fe, #1e2a44);
+  --tag-text: light-dark(#1a56db, #8ab4f8);
   --max-width: 800px;
 }
 
@@ -296,8 +297,8 @@ a:hover {
 }
 
 .post-content .pink-elephant .highlight {
-  color: #b84a72;
-  background: #fff2f6;
+  color: light-dark(#b84a72, #f08cb0);
+  background: light-dark(#fff2f6, #2e1a22);
 }
 
 .post-content .pink-elephant pre {
@@ -329,7 +330,7 @@ a:hover {
 .tag:hover {
   text-decoration: none;
   background: var(--tag-text);
-  color: #fff;
+  color: var(--bg);
 }
 
 .tag-count {
